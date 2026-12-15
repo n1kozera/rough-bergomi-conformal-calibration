@@ -1,6 +1,6 @@
 # Conformal Prediction for Rough Volatility: Neural Surrogate Calibration of the Rough Bergomi Model
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/n1kozera/rough-bergomi-conformal-calibration/blob/main/notebooks/demo_calibration.ipynb) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/n1kozera/rough-bergomi-conformal-calibration/blob/main/notebook/demo_calibration.ipynb) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
 A GPU-accelerated neural pricing surrogate and distribution-free uncertainty quantification layer for the **Rough Bergomi** stochastic volatility model, evaluated across 40,000 synthetic surfaces and 15 years of daily S&P 500 (SPX) option surfaces (2010–2024).
 
