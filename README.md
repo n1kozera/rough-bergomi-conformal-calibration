@@ -4,7 +4,7 @@
 
 A GPU-accelerated neural pricing surrogate and distribution-free uncertainty quantification layer for the **Rough Bergomi** stochastic volatility model, evaluated across 40,000 synthetic surfaces and 15 years of daily S&P 500 (SPX) option surfaces (2010–2024).
 
-📄 **[Read the Full Dissertation (`paper/dissertation.pdf`)]**
+**[Read the Full Dissertation](paper/dissertation.pdf)**
 
 ---
 
